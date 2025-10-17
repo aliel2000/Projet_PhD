@@ -1,0 +1,17 @@
+to run homogenization "C:\Users\aliel\Desktop\Script_lattice\Projet\fedoo-master\examples\homogenization\periodic_homogenization.py"
+
+To put the VTK input "C:\Users\aliel\Desktop\Script_lattice\Projet\fedoo-master\util\meshes"
+
+
+
+
+
+Generate bezier bcc lattice 
+
+# Navigate to the project root directory
+cd C:\Users\aliel\Desktop\Script_lattice\Projet\microgen
+
+# Install in editable/development mode
+pip install -e .
+
+Install mmg :    conda install -c set3mah mmg
